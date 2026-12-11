@@ -115,8 +115,8 @@ cp -r ~/.config/{hypr,waybar,rofi,kitty} ~/.config_backup/ 2>/dev/null
 *(Если в папке `~/.config/hypr/` у вас остался старый файл `hyprland.conf`, удалите или переименуйте его, чтобы Hyprland читал новый `hyprland.lua`).*
 
 ```bash
-git clone https://github.com
-cd Chill-neon-pixel-rice
+git clone https://github.com/samodurovmikhail16-sudo/Chill-neon-pixel-rice.git
+cd Chill-neon-pixel-rice 
 
 mkdir -p ~/.config/{hypr,waybar,rofi,kitty}
 cp -r hypr/* ~/.config/hypr/
